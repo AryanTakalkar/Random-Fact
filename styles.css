@@ -2,7 +2,7 @@ body {
     font-family: 'Press Start 2P', cursive; /* Game-like font */
     background-color: #121212; 
     background-image: url('./image.png');
-    color: #ffffff; 
+    color: #edf07c; 
     display: flex;
     justify-content: center;
     align-items: center;
